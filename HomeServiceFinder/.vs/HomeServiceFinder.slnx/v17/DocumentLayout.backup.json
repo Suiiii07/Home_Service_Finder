@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\pages\\new_admin\\addservice.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\new_admin\\addservice.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\pages\\new_admin\\addservice.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\new_admin\\addservice.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\masterpage\\adminmaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:masterpage\\adminmaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database_1\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database_1\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\database_1\\userdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database_1\\userdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\pages\\new_admin\\addserviceprovider.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\new_admin\\addserviceprovider.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\pages\\new_admin\\addserviceprovider.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\new_admin\\addserviceprovider.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\database_1\\workerdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database_1\\workerdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\pages\\new_admin\\edituserdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\new_admin\\edituserdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\pages\\user\\service.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\service.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\database_1\\bookingdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database_1\\bookingdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\pages\\user\\user_dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\user_dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\pages\\new_admin\\addbooking.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\new_admin\\addbooking.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database_1\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database_1\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database_1\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database_1\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminMaster.Master",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\MasterPage\\AdminMaster.Master",
+              "RelativeDocumentMoniker": "MasterPage\\AdminMaster.Master",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\MasterPage\\AdminMaster.Master",
+              "RelativeToolTip": "MasterPage\\AdminMaster.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-02T06:22:15.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddService.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\AddService.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\New_Admin\\AddService.aspx.cs",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\AddService.aspx.cs",
+              "RelativeToolTip": "Pages\\New_Admin\\AddService.aspx.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAmwEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:48:51.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddService.aspx",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\AddService.aspx",
+              "RelativeDocumentMoniker": "Pages\\New_Admin\\AddService.aspx",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\AddService.aspx",
+              "RelativeToolTip": "Pages\\New_Admin\\AddService.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-01T18:47:26.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WorkerDetails.sql ",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database_1\\WorkerDetails.sql",
+              "RelativeDocumentMoniker": "Database_1\\WorkerDetails.sql",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database_1\\WorkerDetails.sql",
+              "RelativeToolTip": "Database_1\\WorkerDetails.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-01T17:59:35.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditUserDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\EditUserDetails.aspx",
+              "RelativeDocumentMoniker": "Pages\\New_Admin\\EditUserDetails.aspx",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\EditUserDetails.aspx",
+              "RelativeToolTip": "Pages\\New_Admin\\EditUserDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-01T17:37:21.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddServiceProvider.aspx",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\AddServiceProvider.aspx",
+              "RelativeDocumentMoniker": "Pages\\New_Admin\\AddServiceProvider.aspx",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\AddServiceProvider.aspx",
+              "RelativeToolTip": "Pages\\New_Admin\\AddServiceProvider.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-01T12:42:32.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "user_dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\User\\user_dashboard.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\user_dashboard.aspx",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\User\\user_dashboard.aspx",
+              "RelativeToolTip": "Pages\\User\\user_dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-30T07:40:02.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "service.aspx",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\User\\service.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\service.aspx",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\User\\service.aspx",
+              "RelativeToolTip": "Pages\\User\\service.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-30T07:39:17.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserDetails.sql ",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database_1\\UserDetails.sql",
+              "RelativeDocumentMoniker": "Database_1\\UserDetails.sql",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database_1\\UserDetails.sql",
+              "RelativeToolTip": "Database_1\\UserDetails.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-30T07:28:11.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddServiceProvider.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\AddServiceProvider.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\New_Admin\\AddServiceProvider.aspx.cs",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\AddServiceProvider.aspx.cs",
+              "RelativeToolTip": "Pages\\New_Admin\\AddServiceProvider.aspx.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAAAAAB0BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T06:53:51.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tables.sql ",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database_1\\Tables.sql",
+              "RelativeDocumentMoniker": "Database_1\\Tables.sql",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database_1\\Tables.sql",
+              "RelativeToolTip": "Database_1\\Tables.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-30T06:47:36.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookingDetails.sql ",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database_1\\BookingDetails.sql",
+              "RelativeDocumentMoniker": "Database_1\\BookingDetails.sql",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database_1\\BookingDetails.sql",
+              "RelativeToolTip": "Database_1\\BookingDetails.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-30T06:40:03.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddBooking.aspx",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\AddBooking.aspx",
+              "RelativeDocumentMoniker": "Pages\\New_Admin\\AddBooking.aspx",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Pages\\New_Admin\\AddBooking.aspx",
+              "RelativeToolTip": "Pages\\New_Admin\\AddBooking.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-30T06:12:29.015Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

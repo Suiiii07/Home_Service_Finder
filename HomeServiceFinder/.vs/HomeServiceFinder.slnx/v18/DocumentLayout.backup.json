@@ -1,0 +1,497 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\user\\user_dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\user_dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\user\\user_booking.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\user_booking.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\user\\service_provider.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\service_provider.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\user\\service.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\service.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\user\\profile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\profile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\anujm\\source\\repos\\homeservicefinder\\pages\\user\\more_services.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\more_services.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\anujm\\source\\repos\\homeservicefinder\\pages\\user\\equipment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\equipment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\anujm\\source\\repos\\homeservicefinder\\pages\\user\\contact_us.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\contact_us.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\anujm\\source\\repos\\homeservicefinder\\pages\\user\\confirm_booking.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\confirm_booking.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\anujm\\source\\repos\\homeservicefinder\\pages\\user\\change_password.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\change_password.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\anujm\\source\\repos\\homeservicefinder\\pages\\user\\appointment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\appointment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\user\\about_us.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\about_us.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\anujm\\source\\repos\\homeservicefinder\\pages\\user\\service_provider.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\service_provider.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\database_1\\workerdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database_1\\workerdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\database_1\\userdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database_1\\userdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\login_signup\\user_signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\login_signup\\user_signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\user\\profile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\profile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\user\\service.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\service.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\user\\user_booking.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\user_booking.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\user\\user_dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\user_dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\login_signup\\loginpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\login_signup\\loginpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\login_signup\\loginpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\login_signup\\loginpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\database_1\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database_1\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\user\\about_us.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\user\\about_us.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\login_signup\\user_signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\login_signup\\user_signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\login_signup\\worker_signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\login_signup\\worker_signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\service_provider\\service_provider_booking.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\service_provider\\service_provider_booking.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\pages\\login_signup\\worker_signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:pages\\login_signup\\worker_signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\database_1\\address.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database_1\\address.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "more_services.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\more_services.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\more_services.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\more_services.aspx",
+              "RelativeToolTip": "Pages\\User\\more_services.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-29T09:21:23.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "equipment.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\equipment.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\equipment.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\equipment.aspx",
+              "RelativeToolTip": "Pages\\User\\equipment.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-29T09:21:06.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "contact_us.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\contact_us.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\contact_us.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\contact_us.aspx",
+              "RelativeToolTip": "Pages\\User\\contact_us.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-29T09:20:37.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "confirm_booking.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\confirm_booking.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\confirm_booking.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\confirm_booking.aspx",
+              "RelativeToolTip": "Pages\\User\\confirm_booking.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-29T09:20:19.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "change_password.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\change_password.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\change_password.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\change_password.aspx",
+              "RelativeToolTip": "Pages\\User\\change_password.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-29T09:20:05.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appointment.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\appointment.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\appointment.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\appointment.aspx",
+              "RelativeToolTip": "Pages\\User\\appointment.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-29T09:19:50.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "profile.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\profile.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\User\\profile.aspx.cs",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\profile.aspx.cs",
+              "RelativeToolTip": "Pages\\User\\profile.aspx.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAowMcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T09:39:32.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "profile.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\profile.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\profile.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\profile.aspx",
+              "RelativeToolTip": "Pages\\User\\profile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-26T09:38:50.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "service.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\service.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\User\\service.aspx.cs",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\service.aspx.cs",
+              "RelativeToolTip": "Pages\\User\\service.aspx.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAowFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T09:38:19.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "service.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\service.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\service.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\service.aspx",
+              "RelativeToolTip": "Pages\\User\\service.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-26T09:37:37.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "service_provider.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\service_provider.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\User\\service_provider.aspx.cs",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\service_provider.aspx.cs",
+              "RelativeToolTip": "Pages\\User\\service_provider.aspx.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwFEAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T09:37:08.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "service_provider.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\service_provider.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\service_provider.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\service_provider.aspx",
+              "RelativeToolTip": "Pages\\User\\service_provider.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-26T09:36:29.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "user_booking.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\user_booking.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\User\\user_booking.aspx.cs",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\user_booking.aspx.cs",
+              "RelativeToolTip": "Pages\\User\\user_booking.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T09:35:12.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "user_booking.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\user_booking.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\user_booking.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\user_booking.aspx",
+              "RelativeToolTip": "Pages\\User\\user_booking.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-26T09:34:47.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "user_dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\user_dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\User\\user_dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\user_dashboard.aspx.cs",
+              "RelativeToolTip": "Pages\\User\\user_dashboard.aspx.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAmwGcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T09:33:52.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "user_dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\user_dashboard.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\user_dashboard.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\user_dashboard.aspx",
+              "RelativeToolTip": "Pages\\User\\user_dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-26T09:33:27.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "loginPage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\loginPage.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\login_signup\\loginPage.aspx.cs",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\loginPage.aspx.cs",
+              "RelativeToolTip": "Pages\\login_signup\\loginPage.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T09:32:42.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "loginPage.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\loginPage.aspx",
+              "RelativeDocumentMoniker": "Pages\\login_signup\\loginPage.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\loginPage.aspx",
+              "RelativeToolTip": "Pages\\login_signup\\loginPage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-26T09:31:32.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "about_us.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\about_us.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\User\\about_us.aspx.cs",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\about_us.aspx.cs",
+              "RelativeToolTip": "Pages\\User\\about_us.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T09:06:39.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "about_us.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\about_us.aspx",
+              "RelativeDocumentMoniker": "Pages\\User\\about_us.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\User\\about_us.aspx",
+              "RelativeToolTip": "Pages\\User\\about_us.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-26T09:05:08.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "User_SignUp.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\User_SignUp.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\login_signup\\User_SignUp.aspx.cs",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\User_SignUp.aspx.cs",
+              "RelativeToolTip": "Pages\\login_signup\\User_SignUp.aspx.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwEIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T07:26:51.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User_SignUp.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\User_SignUp.aspx",
+              "RelativeDocumentMoniker": "Pages\\login_signup\\User_SignUp.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\User_SignUp.aspx",
+              "RelativeToolTip": "Pages\\login_signup\\User_SignUp.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-23T07:26:46.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Tables.sql ",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Database_1\\Tables.sql",
+              "RelativeDocumentMoniker": "Database_1\\Tables.sql",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Database_1\\Tables.sql",
+              "RelativeToolTip": "Database_1\\Tables.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-23T07:04:48.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WorkerDetails.sql ",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Database_1\\WorkerDetails.sql",
+              "RelativeDocumentMoniker": "Database_1\\WorkerDetails.sql",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Database_1\\WorkerDetails.sql",
+              "RelativeToolTip": "Database_1\\WorkerDetails.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-23T06:56:11.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserDetails.sql ",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Database_1\\UserDetails.sql",
+              "RelativeDocumentMoniker": "Database_1\\UserDetails.sql",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Database_1\\UserDetails.sql",
+              "RelativeToolTip": "Database_1\\UserDetails.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-23T06:52:49.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Address.sql ",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Database_1\\Address.sql",
+              "RelativeDocumentMoniker": "Database_1\\Address.sql",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Database_1\\Address.sql",
+              "RelativeToolTip": "Database_1\\Address.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-23T06:52:46.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "service_provider_booking.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\Service_Provider\\service_provider_booking.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\Service_Provider\\service_provider_booking.aspx.cs",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\Service_Provider\\service_provider_booking.aspx.cs",
+              "RelativeToolTip": "Pages\\Service_Provider\\service_provider_booking.aspx.cs",
+              "ViewState": "AgIAABcBAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T06:49:45.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Worker_SignUp.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\Worker_SignUp.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\login_signup\\Worker_SignUp.aspx.cs",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\Worker_SignUp.aspx.cs",
+              "RelativeToolTip": "Pages\\login_signup\\Worker_SignUp.aspx.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAiwOIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T06:48:53.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Worker_SignUp.aspx",
+              "DocumentMoniker": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\Worker_SignUp.aspx",
+              "RelativeDocumentMoniker": "Pages\\login_signup\\Worker_SignUp.aspx",
+              "ToolTip": "C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\Pages\\login_signup\\Worker_SignUp.aspx",
+              "RelativeToolTip": "Pages\\login_signup\\Worker_SignUp.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-23T06:48:44.304Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

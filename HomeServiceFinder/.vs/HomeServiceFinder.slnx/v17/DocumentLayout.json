@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\bookingdetails - admin.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\bookingdetails - admin.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\bookingdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\bookingdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\workerdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\workerdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\address.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\address.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\userdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\userdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\bookingdetails - admin.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\bookingdetails - admin.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\address.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\address.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\userdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\userdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\workerdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\workerdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|c:\\users\\krupali\\desktop\\homeservicefinder\\homeservicefinder\\database\\bookingdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{38D73A0F-DDA9-4FC3-BAE0-98DA490995F5}|HomeServiceFinder.csproj|solutionrelative:database\\bookingdetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingDetails.sql ",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\BookingDetails.sql",
+              "RelativeDocumentMoniker": "Database\\BookingDetails.sql",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\BookingDetails.sql",
+              "RelativeToolTip": "Database\\BookingDetails.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-02T16:06:51.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WorkerDetails.sql ",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\WorkerDetails.sql",
+              "RelativeDocumentMoniker": "Database\\WorkerDetails.sql",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\WorkerDetails.sql",
+              "RelativeToolTip": "Database\\WorkerDetails.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-02T16:04:16.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tables.sql ",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\Tables.sql",
+              "RelativeDocumentMoniker": "Database\\Tables.sql",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\Tables.sql",
+              "RelativeToolTip": "Database\\Tables.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-02T15:59:06.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserDetails.sql ",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\UserDetails.sql",
+              "RelativeDocumentMoniker": "Database\\UserDetails.sql",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\UserDetails.sql",
+              "RelativeToolTip": "Database\\UserDetails.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-02T15:57:09.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Address.sql ",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\Address.sql",
+              "RelativeDocumentMoniker": "Database\\Address.sql",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\Address.sql",
+              "RelativeToolTip": "Database\\Address.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-02T15:55:44.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingDetails - Admin.sql ",
+              "DocumentMoniker": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\BookingDetails - Admin.sql",
+              "RelativeDocumentMoniker": "Database\\BookingDetails - Admin.sql",
+              "ToolTip": "C:\\Users\\Krupali\\Desktop\\HomeServiceFinder\\HomeServiceFinder\\Database\\BookingDetails - Admin.sql",
+              "RelativeToolTip": "Database\\BookingDetails - Admin.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-02T15:54:25.055Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

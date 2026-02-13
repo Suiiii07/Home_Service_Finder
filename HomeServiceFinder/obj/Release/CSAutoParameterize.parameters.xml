@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="mycon-Web.config Connection String" description="mycon Connection String used in web.config by the application to access the database." defaultValue="Server=tcp:homeservicefinder-server.database.windows.net,1433;Initial Catalog=Home_Service_Finder_New_SSMS;Persist Security Info=False;User ID=homeservicefinder-server-admin;Password=G$NPJ29ferdFuiMv;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;" tags="SqlConnectionString">
+    <parameterEntry kind="XmlFile" scope="C:\\Users\\anujm\\source\\repos\\HomeServiceFinder\\obj\\Release\\Package\\PackageTmp\\Web\.config$" match="/configuration/connectionStrings/add[@name='mycon']/@connectionString" />
+  </parameter>
+</parameters>
